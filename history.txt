@@ -1,0 +1,71 @@
+  598  history > history.txt
+  599  git commit -am"me and history files"
+  600  git commit -am "me and history files"
+  601  git add .
+  602  git commit -am "me and history files"
+  603  git push origin main
+  604  nano .github/workflows/cicd.yml
+  605  git commit -am "cicd update 3"
+  606  git push origin main
+  607  cd ..
+  608  https://github.com/pearse1104/Devopsca2q2
+  609  git clone https://github.com/pearse1104/Devopsca2q2
+  610  ls
+  611  cd Dee
+  612  ve
+  613  cd Deveopsca2q2
+  614  cd Devopsca2q2
+  615  ls
+  616  gh repo create Devopsca2q2
+  617  gh repo create Devopsca2q2 --public
+  618  git remote set-url https://github.com/EmmanFulfilled/Devopsca2q2.git
+  619  git remote set-url origin https://github.com/EmmanFulfilled/Devopsca2q2.git
+  620  git init
+  621  git push -u origin main
+  622  mkdir-p
+  623  mkdir -p .github/workflows
+  624  git mv bash-ci.yml .github/workflows/bash-ci.yml
+  625  nano .github/workflows/bash-ci.yml
+  626  git status
+  627  git commit -am "yml envirn changed"
+  628  git push origin mian
+  629  git push origin main
+  630  nanao hellos.sh
+  631  nano hellos.sh
+  632  nano hello.sh
+  633  nano inde.html
+  634  ls
+  635  nano index.html
+  636  git add .
+  637  git status
+  638  git commit -m "hello modified #1"
+  639  git push origin mian
+  640  git push origin main
+  641  nano .github/workflows/bash-ci.yml
+  642  git commit -am "yml hanged"
+  643  git push origin main
+  644  nano hello.sh
+  645  git add .
+  646  git commit -m "hello modified #2"
+  647  git push origin main
+  648  nano .github/workflows/bash-ci.yml
+  649  git switch -c BASH-CI
+  650  git checkout -b mian
+  651  git checkout -b main
+  652  git switch -c main
+  653  git switch main
+  654  git status
+  655  gti add .
+  656  git add .
+  657  git commit -m "modified for bash-ci"
+  658  git push origin main
+  659  nano hello.sh
+  660  git switch -c BASH-CI
+  661  git switch BASH-CI
+  662  git add .
+  663  git status
+  664  git commit -m "step 13
+  665  git push origin main
+  666  git push origin BASH-CI
+  667  whoami > Me.txt
+  668  history | grep history
