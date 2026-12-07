@@ -1,4 +1,11 @@
+name: Bash Script CI
 
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.sh'          # only runs when a .sh file changes
+  workflow_dispatch:
 
 jobs:
   ci-bash:
